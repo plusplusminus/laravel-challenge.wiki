@@ -1,1 +1,1 @@
-Welcome to the laraval-challenge wiki!
+Welcome to the laravel-challenge wiki!
