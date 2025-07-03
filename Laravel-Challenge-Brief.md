@@ -9,7 +9,7 @@
 - Communication skills
 
 ### After Submission
-1. Send your code repository link to admin@plusplusminus.co.za
+1. Send your code repository link to admin@plusplusminus.co.za + melissa@plusplusminus.co.za
 2. We'll review your submission
 3. You'll be invited to a 45-minute discussion where you'll:
    - Walk us through your solution
@@ -22,7 +22,7 @@
 - Feel free to use any additional libraries or tools you're comfortable with
 - Focus on quality over quantity
 - Don't hesitate to make practical compromises, but document your decisions
-- Reach out if you have any questions at admin@plusplusminus.co.za
+- Reach out if you have any questions at admin@plusplusminus.co.za + melissa@plusplusminus.co.za
 
 ## Submission Timeline
 - You can choose how much time you (can/want to) spend on this challenge - we understand that you have an existing position and other commitments also
